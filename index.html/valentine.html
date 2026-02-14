@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Girl 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    img {
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #e91e63;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    button:hover {
+      background: #d81b60;
+    }
+
+    #popup {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .popup-box {
+      background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+      padding: 80px;
+      border-radius: 60px;
+      width: 600px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .popup-box h3 {
+      color: #e91e63;
+      margin-top: 0;
+
+    }
+     
+  </style>
+</head>
+<body>
+
+  <img src="images/download.jpg" alt="My Love">
+
+  <h2>Flowers for you my love. Are you willing to take it?</h2>
+
+  <div>
+    <button onclick="yesAnswer()">Yes babi</button>
+    <button id="noBtn" onmouseover="moveNo()">No sino kba</button>
+  </div>
+
+  <div id="popup">
+    <div class="popup-box">
+
+      <img src="images/download (1).jpg" alt="My baby">
+      <h3>YEPPIEE, HERES YOUR FLOWER MY BABY! I LOVE YOU SO MUCH MY BABYY!</h3>
+      <p>Thank you for accepting my flowers, even though through virtual lng.
+        But still you deserve more than this virtual flower, as of now ito lng muna bibigay ko sayo nga flower.
+        I hope you love it or like it somehow. Always remember, I love you so much! 
+        
+        <br><br>I love you so much babi and happy valentines day!!!</p>
+      
+        <button onclick="proceedToRealMessage()">and now...(click here)</button>
+    </div>
+  </div>
+
+  <script>
+    function yesAnswer() {
+      document.getElementById("popup").style.display = "flex";
+    }
+
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+
+    function moveNo() {
+      const noBtn = document.getElementById("noBtn");
+      noBtn.style.position = "absolute";
+      noBtn.style.left = Math.random() * 80 + "vw";
+      noBtn.style.top = Math.random() * 80 + "vh";
+    }
+    
+    function proceedToRealMessage() {
+  window.location.href = "valentine2.html";
+}
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hi My Love 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 900px;
+      width: 90%;
+      padding: 20px;
+      gap: 40px;
+    }
+
+    .image {
+      flex: 1;
+    }
+
+    .image img {
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    .message-box {
+      flex: 1;
+      background: #fff0f5;
+      border-radius: 20px;
+      padding: 30px;
+      text-align: left;
+    }
+
+    .message-box h1 {
+      color: #e91e63;
+      margin-top: 0;
+    }
+
+    .message-box p {
+      color: #555;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .message-box button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 18px;
+      border-radius: 25px;
+      border: none;
+      background: #e91e63;
+      color: white;
+      cursor: pointer;
+    }
+
+    .message-box button:hover {
+      background: #d81b60;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+      .message-box {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+  
+    <div class="image">
+      <img src="images/@basiilleaf.jpg" alt="My Love">
+    </div>
+
+    <div class="message-box">
+      <h1>Hello! my beautiful baby!</h1>
+      <p>
+        Happy Valentine’s Day! My baby!!<br><br>
+        I just wanted to say that you’re the most amazing person in my life. 
+        I hope this little virtual flower and virtual love letter brightens your day.
+        I know its very simple code lng and the design is very plain, but yea I did my best.
+        Anyways, I hope you love you love this a simple code I made. I love you so much baby!
+      </p>
+      <button onclick="goToFlower()">Click here baby to see your flower.</button>
+    </div>
+  </div>
+
+  <script>
+    function goToFlower() {
+      window.location.href = "valentine.html";
+    }
+  </script>
+
+</body>
+</html>

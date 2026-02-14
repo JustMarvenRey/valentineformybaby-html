@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Valentine Letter 💌</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+      font-family: 'Georgia', serif;
+      display: flex;
+      justify-content: center;
+      overflow-x: hidden;
+    }
+
+    /* Falling LOVE background container */
+    .love-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-100px);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translateY(110vh);
+        opacity: 0;
+      }
+    }
+
+    .love {
+      position: absolute;
+      top: -50px;
+      color: #e91e63;
+      font-weight: bold;
+      font-size: 24px;
+      animation: fall linear infinite;
+      opacity: 0.4;
+    }
+
+    .letter {
+      background: white;
+      max-width: 700px;
+      width: 100%;
+      padding: 50px;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      line-height: 1.8;
+      font-size: 18px;
+      color: #444;
+      position: relative;
+      z-index: 1;
+    }
+
+    .letter h1 {
+      text-align: center;
+      color: #e91e63;
+      margin-top: 0;
+    }
+
+    .signature {
+      margin-top: 40px;
+      text-align: right;
+      font-style: italic;
+      font-size: 20px;
+      color: #e91e63;
+    }
+
+    button {
+      margin-top: 40px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background: #e91e63;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    button:hover {
+      background: #d81b60;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOVE Background -->
+  <div class="love-bg" id="loveBg"></div>
+
+  <div class="letter">
+    <h1>Happy Valentine’s Day, My One and Only Baby!</h1>
+
+    <p>
+      My Baby Sarah Tiongzon,
+      <br><br>
+      Happy Valentine’s Day, my baby. First of all, I want to say how thankful and grateful I am that you exist in my life, not just as a person, but as the love of my life. Meeting you feels like a one in a million chance. You made me feel loved, safe, secure, and so many emotions that I can’t even fully explain. Being with you makes me want to stay by your side until eternity. I’m willing to sacrifice everything just to be with you and give you all the love and care that you truly deserve.
+        <br><br>
+Just being with you feels so special… I always want to be near you, to hold you close, and to spend forever with you. The love you give me is so wonderful. All the things you do for me, even the ones I never asked for, melt my heart every single time. The way you treat me means everything to me. You are the woman I’ve been looking for, my answered prayer.
+<br><br>
+I will never forget how beautiful you are, so demure, so pretty, so cute, so sexy, so unbelievably attractive, and every word that defines beauty fits you perfectly. I love you so much, my baby. I love you with all my heart. I love you unconditionally. I will never stop loving you. I will love you until eternity, and I will never get tired of loving you. I will stay by your side through our ups and downs.
+<br><br>
+Please never forget that I will always be here for you, even if the whole world turns against you. I will be your pahinga, your tahanan, your comforter, your listener, your human diary, anything you need me to be. I will never judge you or make fun of what you’ve been through. I am always here to understand you.
+<br><br>
+I dream of all the moments we will share together... yea, the laughter, the adventures, the quiet evenings, the little inside jokes, and even the challenges that will only make us stronger. I want to build memories with you that we will treasure forever. I want to celebrate every small victory and comfort you in every hard moment. You are my home, my peace, my joy, and my greatest blessing.
+<br><br>
+I hope this simple code I made for you brightens your day and makes you happy somehow. I love you so much, my baby. Once again, Happy Valentine’s Day. I LOVE YOU SO MUUUUUUUUUUUUUUUUUCH! 💖
+    </p>
+
+    <div class="signature">
+      Love always,<br>
+      Babi Marbenie 💌
+    </div>
+
+    <audio id="bgMusic" autoplay loop>
+  <source src="music/Harana - Parokya ni Edgar (Lyrics).mp3" type="audio/mpeg">
+    </audio>
+
+
+  <script>
+    function goBack() {
+      window.history.back();
+    }
+
+    function createLove() {
+      const container = document.getElementById("loveBg");
+
+      for (let i = 0; i < 25; i++) {
+        const love = document.createElement("div");
+        love.className = "love";
+        love.innerHTML = "I LOVE YOU, BABY!";
+        love.style.left = Math.random() * 100 + "vw";
+        love.style.animationDuration = (5 + Math.random() * 5) + "s";
+        love.style.animationDelay = Math.random() * 5 + "s";
+        container.appendChild(love);
+      }
+    }
+
+    createLove();
+
+    document.addEventListener("click", function() {
+    const music = document.getElementById("bgMusic");
+    music.volume = 0.4; // 40% volume
+    music.play();
+  }, { once: true });
+
+  </script>
+
+</body>
+</html>
